@@ -3,9 +3,8 @@ import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 const read = async path => JSON.parse(await readFile(new URL(path,import.meta.url),'utf8'));
 test('November 23 features fractions and archives the November 16 menu',async()=>{
- const current=await read('../content/home-practice.json');
+ const current=await read('../content/home-practice/2026-11-23.json');
  const previous=await read('../content/home-practice/2026-11-16.json');
- const manifest=await read('../public/generated/public-window-v2.json');
  for(const field of ['routine','access','stopRule','familyCheck','districtResources']) assert.deepEqual(current[field],previous[field],field);
  assert.equal(previous.week.id,'2026-11-16');
  assert.equal(current.updatedOn,'November 22, 2026');
@@ -27,6 +26,22 @@ test('November 23 features fractions and archives the November 16 menu',async()=
  assert.match(current.policy,/optional activity/);
  assert.match(current.unfinished,/Finish only the small piece identified for you/);
  assert.doesNotMatch(current.policy + current.unfinished + current.week.connection,/routine homework|not routinely assigned|not automatically homework/i);
+
+});
+
+test('November 30 features reading, storytelling and fairness while preserving prior resources', async () => {
+ const current=await read('../content/home-practice.json');
+ const previous=await read('../content/home-practice/2026-11-23.json');
+ const manifest=await read('../public/generated/public-window-v2.json');
+ assert.equal(current.updatedOn,'November 29, 2026');
+ assert.equal(current.week.from,'2026-11-30');
+ assert.equal(current.week.through,'2026-12-06');
+ assert.deepEqual(current.week.featuredIds,['reading','story','fairness']);
+ assert.deepEqual(current.week.activities.map(item=>item.id),previous.week.activities.map(item=>item.id));
+ for (const field of ['policy','routine','access','stopRule','familyCheck','districtResources','resources']) assert.deepEqual(current[field],previous[field],field);
+ assert.match(current.unfinished,/Finish only the small piece identified for you/);
+ assert.doesNotMatch(current.unfinished,/fractions/i);
+ assert.match(current.week.connection,/Nothing from this menu needs to be handed in/);
  assert.doesNotMatch(JSON.stringify(manifest),/routine homework|not routinely assigned/i);
  assert.deepEqual(manifest.homePractice,current);
 });

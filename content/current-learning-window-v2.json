@@ -1,7 +1,7 @@
 {
   "schemaVersion": "classroom-os-current-window/v2",
-  "contentVersion": "2026-11-23-family-practice",
-  "sourceUpdatedAt": "2026-11-22",
+  "contentVersion": "2026-11-30-family-practice",
+  "sourceUpdatedAt": "2026-11-29",
   "window": {
     "id": "september-opening",
     "effectiveFrom": "2026-09-08",
@@ -1621,7 +1621,7 @@
     }
   ],
   "classroomWelcome": {
-    "updatedOn": "November 22, 2026",
+    "updatedOn": "November 29, 2026",
     "classLabel": "Division 8",
     "location": "Room 112 · Annex · Walnut Road Elementary",
     "title": "Welcome to our Division 8 community",
@@ -1629,8 +1629,8 @@
     "recapTitle": "What we’re working on",
     "recap": "Our learning includes Nevermoor, mathematical explanations, creative projects and thoughtful reflection. We will check where everyone stopped and continue from there.",
     "nextTitle": "Coming up",
-    "next": "Week of November 23: finish fractions and other class work, prepare Bloxels presentations and begin or continue the two-country inquiry.",
-    "later": "Follow the instructions for work your teacher has already identified. The optional home-practice menu offers fractions, reading and fairness choices without a hand-in deadline.",
+    "next": "Week of November 30: we plan to continue reading and storytelling, finish work already underway and make time for problem-solving. We’ll adjust the order as needed.",
+    "later": "For optional home practice, read or listen in any language, tell a tiny mystery, or talk about what makes a game fair. Follow your teacher’s instructions for any specific unfinished work.",
     "reminders": [
       {
         "title": "Volunteer and driver registration · each school year",
@@ -2035,16 +2035,16 @@
     "note": "These are our usual weekly routines. Check the Shape of the Day and your teacher’s instructions for changes."
   },
   "learningUpdates": {
-    "updatedOn": "November 22, 2026",
-    "title": "Finishing first-term work and looking ahead",
-    "summary": "This week, the plan is to finish fractions and other first-term work and SpacesEDU postings, prepare Bloxels presentations and begin or continue the two-country inquiry.",
+    "updatedOn": "November 29, 2026",
+    "title": "Reading, storytelling and problem-solving",
+    "summary": "This week, the plan is to continue reading and storytelling, make time for problem-solving and pick up class work where we left off.",
     "note": "Planned next steps, not a record of completed lessons.",
     "subjects": [
       {
         "subject": "Mathematics",
         "status": "Class focus",
         "focus": "Mixed numbers and improper fractions",
-        "detail": "Use equal-part models to show that mixed numbers and improper fractions can name the same amount. At school, finish the fractions work your teacher has identified."
+        "detail": "Use equal-part models to show that mixed numbers and improper fractions can name the same amount. Revisit these models when your teacher brings fractions back in class."
       },
       {
         "subject": "Language Arts",
