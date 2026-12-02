@@ -1,0 +1,118 @@
+{
+  "id": "day-2026-12-03",
+  "date": "2026-12-03",
+  "title": "Thursday · Ratios, Nevermoor and project work",
+  "greeting": "Good morning, Division 8!",
+  "arrival": "Settle in for attendance and get your math materials ready.",
+  "note": "We’ll start with ratios, head to the library, then read and continue Nevermoor. After PE and lunch, we have laptops for existing projects. Winter art starts Friday.",
+  "reflection": "",
+  "blocks": [
+    {
+      "time": "8:35–8:45 am",
+      "title": "Arrival and attendance",
+      "notes": "",
+      "href": "",
+      "firstAction": "Settle in and get ready for math."
+    },
+    {
+      "time": "8:45–9:20 am",
+      "title": "Math · Ratios",
+      "notes": "",
+      "href": "https://mathantics.com/files/pdfs/Worksheets_RatiosAndRates.pdf",
+      "firstAction": "Look at 3 blue counters and 2 red counters. Compare blue to red, then blue to all.",
+      "studentSteps": [
+        "Write blue : red as 3 : 2 and blue : all as 3 : 5. What does the second number count each time?",
+        "Try page 1 of the Math Antics worksheet.",
+        "Finished? Pick a Ratio Relay challenge from your teacher and show how you know."
+      ],
+      "worksheet": {
+        "label": "Math Antics • Ratios worksheet (page 1)",
+        "href": "https://mathantics.com/files/pdfs/Worksheets_RatiosAndRates.pdf",
+        "studentSafe": true
+      }
+    },
+    {
+      "time": "9:20–9:35 am",
+      "title": "Library",
+      "notes": "",
+      "href": "",
+      "firstAction": "Bring your book and follow our exchange routine."
+    },
+    {
+      "time": "9:35–10:20 am",
+      "title": "Independent reading and Nevermoor",
+      "notes": "",
+      "href": "",
+      "firstAction": "Start with your own book, then gather for Nevermoor.",
+      "studentSteps": [
+        "Pick up Nevermoor from our class bookmark.",
+        "Notice one detail you might want to talk about."
+      ]
+    },
+    {
+      "time": "10:20–10:35 am",
+      "title": "Snack",
+      "notes": "",
+      "href": "",
+      "firstAction": "Have your snack and tidy your space."
+    },
+    {
+      "time": "10:35–10:50 am",
+      "title": "Recess",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our usual recess routine."
+    },
+    {
+      "time": "10:50–11:10 am",
+      "title": "Choice and PE prep",
+      "notes": "",
+      "href": "",
+      "firstAction": "Choose colouring or another quiet activity.",
+      "studentSteps": [
+        "Put it away when called.",
+        "Review the plan for PE and get ready to go."
+      ]
+    },
+    {
+      "time": "11:10–11:50 am",
+      "title": "PE",
+      "notes": "",
+      "href": "",
+      "firstAction": "Listen to the safety directions and help everyone get a turn."
+    },
+    {
+      "time": "11:50 am–12:35 pm",
+      "title": "Lunch",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our outside-play and lunch routine."
+    },
+    {
+      "time": "12:35–2:00 pm",
+      "title": "Laptops · SpacesEDU, Bloxels and Socials Inquiry",
+      "notes": "",
+      "href": "",
+      "firstAction": "Open your existing work in SpacesEDU first.",
+      "studentSteps": [
+        "Finish or post one piece if it is ready.",
+        "In Bloxels, make and test one improvement.",
+        "For Socials Inquiry, save one useful source or a note that helps answer your question."
+      ]
+    },
+    {
+      "time": "2:00–2:35 pm",
+      "title": "Save, tidy and pack up",
+      "notes": "",
+      "href": "",
+      "firstAction": "Save your work and plug in your laptop.",
+      "studentSteps": [
+        "Tidy your area and complete your planner.",
+        "Check your belongings before dismissal."
+      ]
+    }
+  ],
+  "backups": [
+    "Without laptops: sketch a Bloxels improvement or make a paper inquiry note and save it for the next work block."
+  ]
+}
