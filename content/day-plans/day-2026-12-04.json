@@ -1,0 +1,89 @@
+{
+  "id": "day-2026-12-04",
+  "date": "2026-12-04",
+  "title": "Friday · A Flurry of Creativity",
+  "greeting": "Good morning, Division 8!",
+  "arrival": "Settle in for attendance and keep your mug handy for hot chocolate.",
+  "note": "We’ll start our winter paintings this morning and return to them after lunch. We’ll pause when our class is called for Deck the Halls and hot chocolate.",
+  "reflection": "",
+  "blocks": [
+    {
+      "time": "8:35–8:45 am",
+      "title": "Arrival and attendance",
+      "notes": "",
+      "href": "",
+      "firstAction": "Settle in and get ready for art."
+    },
+    {
+      "time": "8:45–9:35 am",
+      "title": "Winter art · A Flurry of Creativity",
+      "notes": "",
+      "href": "",
+      "firstAction": "Try white paint on a scrap of dark paper before starting your painting.",
+      "studentSteps": [
+        "Dip your brush, dab off extra paint, then drag lightly to make soft snow.",
+        "Try dots and dashes, then choose a path for the wind to follow."
+      ]
+    },
+    {
+      "time": "9:35–10:35 am",
+      "title": "French",
+      "notes": "",
+      "href": "",
+      "firstAction": "Get ready for French. We’ll pause for hot chocolate if our class is called."
+    },
+    {
+      "time": "10:35–10:50 am",
+      "title": "Recess",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our usual recess routine."
+    },
+    {
+      "time": "10:50–11:10 am",
+      "title": "Snack and PE prep",
+      "notes": "",
+      "href": "",
+      "firstAction": "Have your snack and get ready for PE."
+    },
+    {
+      "time": "11:10–11:50 am",
+      "title": "PE",
+      "notes": "",
+      "href": "",
+      "firstAction": "Listen to the game directions and help everyone get a turn."
+    },
+    {
+      "time": "11:50 am–12:35 pm",
+      "title": "Lunch",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our usual outside play and lunch routine."
+    },
+    {
+      "time": "12:35–2:00 pm",
+      "title": "Winter art · Continue your Flurry painting",
+      "notes": "",
+      "href": "",
+      "firstAction": "Look at your painting from a step back before adding more.",
+      "studentSteps": [
+        "Take your time. Use soft and bright marks to show where the wind is moving.",
+        "If it feels finished, show a partner one detail you chose on purpose. Make a change only if it helps your painting."
+      ]
+    },
+    {
+      "time": "2:00–2:35 pm",
+      "title": "Cleanup, planners and dismissal",
+      "notes": "",
+      "href": "",
+      "firstAction": "Put your painting in the drying area and wash your brush.",
+      "studentSteps": [
+        "Tidy your workspace and pack up for 2:35 dismissal.",
+        "Leadership Crew meets after school."
+      ]
+    }
+  ],
+  "backups": [
+    "If Deck the Halls interrupts art, leave your test sheet or painting in the drying area and pick up after lunch."
+  ]
+}
