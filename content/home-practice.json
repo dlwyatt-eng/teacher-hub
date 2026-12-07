@@ -1,16 +1,16 @@
 {
-  "updatedOn": "November 29, 2026",
+  "updatedOn": "December 6, 2026",
   "policy": "There is no daily homework assignment. Choose a short optional activity that suits your family.",
   "unfinished": "Follow your planner or the instructions Mr. Wyatt gave you. Finish only the small piece identified for you to finish at home. If nothing was identified for home, there is nothing to catch up on from this menu.",
   "routine": "Read or listen for 10–15 minutes, then choose one short activity. Families wanting a longer routine can add a second choice, keeping the total around 30–40 minutes including reading, or less when needed. Spread choices across evenings or select a few for the weekend; do not save up a catch-up pile.",
   "stopRule": "Stop if the work is confusing, upsetting or taking much longer than expected. Let Mr. Wyatt know which part was difficult. Rest, play, family time and activities outside school matter too.",
   "access": "Use paper, drawings, spoken explanations or a language that helps you think. Every menu activity can be done without an online account. No purchase, AI tool or routine portfolio upload is required.",
   "week": {
-    "id": "2026-11-30",
-    "label": "Read for a clue, tell a mystery or make a game fairer",
-    "from": "2026-11-30",
-    "through": "2026-12-06",
-    "connection": "Choose a short activity if it fits your family. These options practise using clues to explain an idea, telling a story that makes sense, and thinking about how rules affect people. Nothing from this menu needs to be handed in.",
+    "id": "2026-12-07",
+    "label": "Read, show a fraction or rethink a rule",
+    "from": "2026-12-07",
+    "through": "2026-12-13",
+    "connection": "If it fits your family, choose a short reading, maths or fairness activity. The fraction option uses familiar models as we get ready to work with percents. Nothing from this menu needs to be handed in.",
     "activities": [
       {
         "id": "math",
@@ -194,8 +194,8 @@
       }
     ],
     "featuredIds": [
+      "fractions",
       "reading",
-      "story",
       "fairness"
     ]
   },
