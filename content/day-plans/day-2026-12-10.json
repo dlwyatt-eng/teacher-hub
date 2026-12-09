@@ -1,0 +1,111 @@
+{
+  "id": "day-2026-12-10",
+  "date": "2026-12-10",
+  "title": "Thursday · Human Rights Day",
+  "greeting": "Good morning, Division 8!",
+  "arrival": "Settle in for attendance.",
+  "note": "Newsroom before library, indoor PE before lunch, and laptops for ongoing work after lunch.",
+  "reflection": "",
+  "blocks": [
+    {
+      "time": "8:35–8:45 am",
+      "title": "Arrival and attendance",
+      "notes": "",
+      "href": "",
+      "firstAction": "Settle in and get ready for our morning."
+    },
+    {
+      "time": "8:45–9:15 am",
+      "title": "Human Rights Newsroom",
+      "notes": "",
+      "href": "",
+      "firstAction": "Watch the class news clip about Hands Off SOGI.",
+      "studentSteps": [
+        "With a partner, ask: Whose voice is missing, and what would you ask them?",
+        "Listen to other ideas. You can talk about the story without sharing anything personal."
+      ]
+    },
+    {
+      "time": "9:15–9:20 am",
+      "title": "Get ready for library",
+      "notes": "",
+      "href": "",
+      "firstAction": "Grab your book and get ready to go."
+    },
+    {
+      "time": "9:20–9:35 am",
+      "title": "Library",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our usual book exchange routine."
+    },
+    {
+      "time": "9:35–10:20 am",
+      "title": "Bloxels or inquiry",
+      "notes": "",
+      "href": "",
+      "firstAction": "Finish a Bloxels presentation or check where your inquiry group left off."
+    },
+    {
+      "time": "10:20–10:35 am",
+      "title": "Snack",
+      "notes": "",
+      "href": "",
+      "firstAction": "Have your snack and tidy your space."
+    },
+    {
+      "time": "10:35–10:50 am",
+      "title": "Recess",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our usual recess routine."
+    },
+    {
+      "time": "10:50–11:10 am",
+      "title": "Nevermoor",
+      "notes": "",
+      "href": "",
+      "firstAction": "Listen from our class bookmark. Notice a detail you want to talk about."
+    },
+    {
+      "time": "11:10–11:50 am",
+      "title": "Indoor PE · Four Corners and Pictionary",
+      "notes": "No gym. Keep paths clear and allow seated options.",
+      "href": "",
+      "firstAction": "Find a safe space for a short partner warm-up.",
+      "studentSteps": [
+        "11:15: Choose a corner by walking or signalling from your spot. When called, lead a movement everyone can try. Nobody is out.",
+        "11:30: Draw or act out a winter or movement clue. After the guess, everyone can try the action in place.",
+        "11:45: Cool down and reset the room."
+      ]
+    },
+    {
+      "time": "11:50 am–12:35 pm",
+      "title": "Lunch",
+      "notes": "",
+      "href": "",
+      "firstAction": "Follow our usual lunch routine."
+    },
+    {
+      "time": "12:35–2:15 pm",
+      "title": "Laptops · Bloxels and inquiry",
+      "notes": "",
+      "href": "",
+      "firstAction": "Pick up your Bloxels work or presentation first.",
+      "studentSteps": [
+        "Then continue the two-country inquiry at the step your group has reached."
+      ]
+    },
+    {
+      "time": "2:15–2:35 pm",
+      "title": "Save, tidy, planners and dismissal",
+      "notes": "",
+      "href": "",
+      "firstAction": "Save your work, return devices and check your planner."
+    }
+  ],
+  "backups": [
+    "If the news clip takes longer, skip the extra example and keep the partner question.",
+    "No new booklet or Math Antics work today."
+  ]
+}
