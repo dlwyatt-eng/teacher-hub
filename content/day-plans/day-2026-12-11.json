@@ -1,0 +1,75 @@
+{
+  "id": "day-2026-12-11",
+  "date": "2026-12-11",
+  "title": "Friday · Division 8",
+  "greeting": "Good morning, Division 8!",
+  "arrival": "Settle in for attendance.",
+  "note": "Nevermoor and French in the morning. Outdoor PE if the yard is safe; Balloon Keep-It-Up if we stay inside.",
+  "reflection": "",
+  "blocks": [
+    {
+      "time": "8:35–8:45 am",
+      "title": "Arrival and attendance",
+      "notes": "",
+      "href": "",
+      "firstAction": "Settle in and get ready for the morning."
+    },
+    {
+      "time": "8:45–9:35 am",
+      "title": "Nevermoor and quiet choice",
+      "notes": "",
+      "href": "",
+      "firstAction": "Listen to Nevermoor, then choose reading, drawing or an inquiry check-in."
+    },
+    {
+      "time": "9:35–10:35 am",
+      "title": "French",
+      "notes": "",
+      "href": "",
+      "firstAction": "Get ready for French with Mr. Eckert."
+    },
+    {
+      "time": "10:35–10:50 am",
+      "title": "Recess",
+      "notes": "",
+      "href": "",
+      "firstAction": ""
+    },
+    {
+      "time": "10:50–11:10 am",
+      "title": "Snack and PE prep",
+      "notes": "",
+      "href": "",
+      "firstAction": "Finish your snack and get ready to move."
+    },
+    {
+      "time": "11:10–11:50 am",
+      "title": "PE: outdoors if the ground is safe",
+      "notes": "",
+      "href": "",
+      "firstAction": "If we stay inside, we’ll play Balloon Keep-It-Up. In a small group, make passes everyone can reach and try to beat your own count."
+    },
+    {
+      "time": "11:50 am–12:35 pm",
+      "title": "Lunch",
+      "notes": "",
+      "href": "",
+      "firstAction": ""
+    },
+    {
+      "time": "12:35–2:00 pm",
+      "title": "Inquiry or quiet choice",
+      "notes": "",
+      "href": "",
+      "firstAction": "Check one source for your two-country inquiry, read, or choose a quiet activity."
+    },
+    {
+      "time": "2:00–2:35 pm",
+      "title": "Tidy, planners and dismissal",
+      "notes": "",
+      "href": "",
+      "firstAction": "Put supplies back, reset the room and pack up for the weekend."
+    }
+  ],
+  "backups": []
+}
