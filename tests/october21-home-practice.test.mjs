@@ -29,14 +29,14 @@ test('November 23 features fractions and archives the November 16 menu',async()=
 
 });
 
-test('December 7 features fractions, reading and fairness while archiving November 30', async () => {
+test('Spirit Week keeps optional choices and preserves the December 7 menu', async () => {
  const current=await read('../content/home-practice.json');
- const previous=await read('../content/home-practice/2026-11-30.json');
+ const previous=await read('../content/home-practice/2026-12-07.json');
  const manifest=await read('../public/generated/public-window-v2.json');
- assert.equal(current.updatedOn,'December 6, 2026');
- assert.equal(current.week.from,'2026-12-07');
- assert.equal(current.week.through,'2026-12-13');
- assert.deepEqual(previous.week.featuredIds,['reading','story','fairness']);
+ assert.equal(current.updatedOn,'December 14, 2026');
+ assert.equal(current.week.from,'2026-12-14');
+ assert.equal(current.week.through,'2026-12-18');
+ assert.deepEqual(previous.week.featuredIds,['fractions','reading','fairness']);
  assert.deepEqual(current.week.featuredIds,['fractions','reading','fairness']);
  assert.deepEqual(current.week.activities.map(item=>item.id),previous.week.activities.map(item=>item.id));
  for (const field of ['policy','routine','access','stopRule','familyCheck','districtResources','resources']) assert.deepEqual(current[field],previous[field],field);

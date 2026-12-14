@@ -1,7 +1,7 @@
 {
   "schemaVersion": "classroom-os-current-window/v2",
-  "contentVersion": "2026-12-07-family-practice",
-  "sourceUpdatedAt": "2026-12-06",
+  "contentVersion": "2026-12-14-family-practice",
+  "sourceUpdatedAt": "2026-12-13",
   "window": {
     "id": "september-opening",
     "effectiveFrom": "2026-09-08",
@@ -1621,7 +1621,7 @@
     }
   ],
   "classroomWelcome": {
-    "updatedOn": "December 6, 2026",
+    "updatedOn": "December 14, 2026",
     "classLabel": "Division 8",
     "location": "Room 112 · Annex · Walnut Road Elementary",
     "title": "Welcome to our Division 8 community",
@@ -1629,8 +1629,8 @@
     "recapTitle": "What we’re working on",
     "recap": "Our learning includes Nevermoor, mathematical explanations, creative projects and thoughtful reflection. We will check where everyone stopped and continue from there.",
     "nextTitle": "Coming up",
-    "next": "Week of December 7: we plan to connect ratios and fractions to percents, and use Future Council to help us ask questions for Social Studies inquiry.",
-    "later": "For optional home practice, read or listen in any language, show a fraction two ways, or talk about what makes a game fair. Follow your teacher’s instructions for any specific unfinished work.",
+    "next": "December 14–18 is Spirit Week. Dressing up is optional. In class, we may revisit equivalent fractions and percents; that is practice, not a new home assignment.",
+    "later": "For optional home practice, read or listen in any language, show a fraction two ways, or talk about what helps everyone join a game. There is no new work to complete over winter break from this hub. Follow your planner or your teacher’s instructions for any specific unfinished work.",
     "reminders": [
       {
         "title": "Volunteer and driver registration · each school year",
@@ -2037,7 +2037,7 @@
   "learningUpdates": {
     "updatedOn": "December 6, 2026",
     "title": "Percents, reading and community questions",
-    "summary": "This week, we plan to begin percents, continue reading, and use Future Council to think about how young people can take part in community decisions.",
+    "summary": "Our learning focus includes reading, fractions and percents, and a two-country inquiry about how young people can take part in community decisions.",
     "note": "Planned next steps, not a record of completed lessons.",
     "subjects": [
       {
